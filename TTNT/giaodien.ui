@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1411</width>
+    <height>850</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Chương trình nhận biết các loại quả </string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color: #2b2b2b; color: #ffffff;</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QTabWidget" name="tabWidget">
+    <property name="geometry">
+     <rect>
+      <x>40</x>
+      <y>20</y>
+      <width>1331</width>
+      <height>791</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>10</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QTabWidget::pane { border: 1px solid #444; } 
+QTabBar::tab { background: #444; color: #aaa; padding: 10px; min-width: 150px; } 
+QTabBar::tab:selected { background: #28a745; color: white; }
+</string>
+    </property>
+    <property name="currentIndex">
+     <number>1</number>
+    </property>
+    <widget class="QWidget" name="tab_upload">
+     <attribute name="title">
+      <string>ĐỌC ẢNH UP LÊN</string>
+     </attribute>
+     <widget class="QGroupBox" name="groupBox_Preview">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>10</y>
+        <width>850</width>
+        <height>730</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">border: 1px solid #555; font-weight: bold;</string>
+      </property>
+      <property name="title">
+       <string>HÌNH ẢNH / VIDEO PREVIEW</string>
+      </property>
+      <widget class="QLabel" name="lbl_viewmanhhinh">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>30</y>
+         <width>830</width>
+         <height>690</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: #000; border: 1px dashed #666;</string>
+       </property>
+       <property name="text">
+        <string>Vui lòng chọn file...</string>
+       </property>
+       <property name="scaledContents">
+        <bool>true</bool>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+     </widget>
+     <widget class="QWidget" name="right_container_upload" native="true">
+      <property name="geometry">
+       <rect>
+        <x>870</x>
+        <y>10</y>
+        <width>340</width>
+        <height>730</height>
+       </rect>
+      </property>
+      <widget class="QGroupBox" name="grp_controls">
+       <property name="geometry">
+        <rect>
+         <x>0</x>
+         <y>0</y>
+         <width>340</width>
+         <height>150</height>
+        </rect>
+       </property>
+       <property name="title">
+        <string>ĐIỀU KHIỂN</string>
+       </property>
+       <widget class="QPushButton" name="btn_upanhvideo">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>30</y>
+          <width>320</width>
+          <height>50</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: #007bff; padding: 12px; font-weight:bold; font-size: 14px;</string>
+        </property>
+        <property name="text">
+         <string>📂 TẢI ẢNH / VIDEO</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="btn_kiemtra">
+        <property name="enabled">
+         <bool>false</bool>
+        </property>
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>90</y>
+          <width>320</width>
+          <height>50</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: #ffc107; color: #000; padding: 12px; font-weight:bold; font-size: 14px;</string>
+        </property>
+        <property name="text">
+         <string>🔍 KIỂM TRA </string>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QGroupBox" name="grp_results">
+       <property name="geometry">
+        <rect>
+         <x>0</x>
+         <y>160</y>
+         <width>340</width>
+         <height>560</height>
+        </rect>
+       </property>
+       <property name="title">
+        <string>KẾT QUẢ </string>
+       </property>
+       <widget class="QListWidget" name="list_log_2">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>30</y>
+          <width>320</width>
+          <height>520</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: #1e1e1e; color: #ff5555; font-size: 11pt;</string>
+        </property>
+       </widget>
+      </widget>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="tab_camera">
+     <attribute name="title">
+      <string>CAMERA </string>
+     </attribute>
+     <widget class="QGroupBox" name="groupBox_Video">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>10</y>
+        <width>891</width>
+        <height>730</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">border: 1px solid #555; font-weight: bold;</string>
+      </property>
+      <property name="title">
+       <string>MÀN HÌNH CAMERA</string>
+      </property>
+      <widget class="QLabel" name="lbl_camera">
+       <property name="geometry">
+        <rect>
+         <x>20</x>
+         <y>20</y>
+         <width>871</width>
+         <height>690</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: #000;</string>
+       </property>
+       <property name="text">
+        <string>NO SIGNAL</string>
+       </property>
+       <property name="scaledContents">
+        <bool>true</bool>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+     </widget>
+     <widget class="QWidget" name="right_container_cam" native="true">
+      <property name="geometry">
+       <rect>
+        <x>870</x>
+        <y>10</y>
+        <width>441</width>
+        <height>731</height>
+       </rect>
+      </property>
+      <widget class="QGroupBox" name="groupBox_Stats">
+       <property name="geometry">
+        <rect>
+         <x>60</x>
+         <y>20</y>
+         <width>340</width>
+         <height>221</height>
+        </rect>
+       </property>
+       <property name="title">
+        <string>THỐNG KÊ </string>
+       </property>
+       <widget class="QLabel" name="label_3">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>30</y>
+          <width>100</width>
+          <height>30</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Táo</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="lbl_tongtao">
+        <property name="geometry">
+         <rect>
+          <x>120</x>
+          <y>30</y>
+          <width>200</width>
+          <height>30</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: #ff0000; font-size: 20px;</string>
+        </property>
+        <property name="text">
+         <string>0</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_5">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>80</y>
+          <width>100</width>
+          <height>30</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>cam:</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="lbl_tongcam">
+        <property name="geometry">
+         <rect>
+          <x>120</x>
+          <y>80</y>
+          <width>200</width>
+          <height>30</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: #ff0000; font-size: 20px;</string>
+        </property>
+        <property name="text">
+         <string>0</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_6">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>130</y>
+          <width>100</width>
+          <height>30</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>xoài:</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="lbl_tongxoai">
+        <property name="geometry">
+         <rect>
+          <x>120</x>
+          <y>130</y>
+          <width>200</width>
+          <height>30</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: #ff0000; font-size: 20px;</string>
+        </property>
+        <property name="text">
+         <string>0</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QPushButton" name="btn_start">
+       <property name="geometry">
+        <rect>
+         <x>60</x>
+         <y>260</y>
+         <width>340</width>
+         <height>50</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: #28a745; padding: 10px; font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>BẬT CAMERA</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="btn_stop">
+       <property name="geometry">
+        <rect>
+         <x>60</x>
+         <y>340</y>
+         <width>340</width>
+         <height>50</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: #dc3545; padding: 10px; font-weight: bold;</string>
+       </property>
+       <property name="text">
+        <string>TẮT CAMERA</string>
+       </property>
+      </widget>
+     </widget>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1411</width>
+     <height>21</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

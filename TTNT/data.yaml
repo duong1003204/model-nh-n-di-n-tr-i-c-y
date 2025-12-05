@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['apple', 'banana', 'orange']
+
+roboflow:
+  workspace: xla-20g89
+  project: hoaqua-dda24
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/xla-20g89/hoaqua-dda24/dataset/1
